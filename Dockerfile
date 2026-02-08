@@ -1,4 +1,4 @@
-# Use una imagen oficial ligera de Python
+#awdsasfdasd Use una imagen oficial ligera de Python
 FROM python:3.11-slim
 
 # Directorio de trabajo dentro del contenedor
